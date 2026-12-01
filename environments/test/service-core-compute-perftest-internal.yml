@@ -55,4 +55,9 @@ A:
     record:
     - 10.112.153.12
     ttl: 300
+  - name: ccd-elasticsearch-app-internal-perftest-lb
+    record:
+    - 10.112.153.252
+    ttl: 300
+
 cname: []

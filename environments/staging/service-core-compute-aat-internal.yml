@@ -83,6 +83,11 @@ A:
     record:
     - 10.96.149.13
     ttl: 300
+  - name: ccd-elasticsearch-app-internal-aat-lb
+    record:
+    - 10.96.149.252
+    ttl: 300
+
 cname:
   - name: civil-service-camunda-staging-aat
     record: jenkins-cluster.service.core-compute-aat.internal.
