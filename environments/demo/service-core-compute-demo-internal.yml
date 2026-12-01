@@ -74,4 +74,9 @@ A:
     record:
     - 10.96.216.12
     ttl: 300
+  - name: ccd-elasticsearch-app-internal-demo-lb
+    record:
+    - 10.96.216.252
+    ttl: 300
+
 cname: []
