@@ -57,4 +57,9 @@ A:
     record:
     - 10.112.53.12
     ttl: 300
+  - name: ccd-elasticsearch-app-internal-ithc-lb
+    record:
+    - 10.112.53.253
+    ttl: 300
+
 cname: []
