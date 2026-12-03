@@ -229,6 +229,10 @@ A:
     record:
     - 10.90.96.20
     ttl: 300
+  - name: docmosis-unified
+    record:
+    - 10.90.96.21
+    ttl: 300
   - name: camunda-bpm
     ttl: 300
     record:
