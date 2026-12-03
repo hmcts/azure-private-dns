@@ -62,6 +62,10 @@ A:
     record:
     - 10.50.97.118
     ttl: 300
+  - name: docmosis-unified
+    record:
+    - 10.50.97.119
+    ttl: 300
   - name: ccd-admin-web
     record:
     - 10.50.97.119

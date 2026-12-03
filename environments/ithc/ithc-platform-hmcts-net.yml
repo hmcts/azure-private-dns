@@ -39,6 +39,10 @@ A:
     record:
     - 10.11.225.111
     ttl: 300
+  - name: docmosis-unified
+    record:
+    - 10.11.225.115
+    ttl: 300
   - name: traefik-sds-00
     ttl: 300
     record:
