@@ -99,6 +99,14 @@ A:
     record:
     - 4.158.63.145
     ttl: 300
+  - name: amp-marketplace
+    record:
+    - 10.11.225.111
+    ttl: 300
+  - name: amp-try-it-now
+    record:
+    - 10.11.225.111
+    ttl: 300
 cname:
   - name: c100-application
     ttl: 300
@@ -293,5 +301,8 @@ cname:
     record: snl-backend-ithc.service.core-compute-ithc.internal.
     ttl: 300
   - name: snl-ui
+    record: hmcts-ithc-h2aabtenhae2aqda.z01.azurefd.net.
+    ttl: 300
+  - name: amp-marketplace-web
     record: hmcts-ithc-h2aabtenhae2aqda.z01.azurefd.net.
     ttl: 300
