@@ -1,0 +1,12 @@
+name: "sit.nl.cjscp.org.uk"
+vnet_links:
+  - link_name: "sps-platform-networking-vnet-demo"
+    vnet_id: "/subscriptions/058bf954-ac1f-462b-bca4-42a30314bd74/resourceGroups/rg-sps-platform-demo/providers/Microsoft.Network/virtualNetworks/sps-platform-networking-vnet-demo"
+    registration_enabled: false
+A:
+  # Private Endpoint to the CPP dev WAF Private Link Service (pe-cpp-dev-dmzwaf-sbox)
+  - name: ccp-marketplace
+    ttl: 300
+    record:
+      - 10.180.18.4
+cname: []
