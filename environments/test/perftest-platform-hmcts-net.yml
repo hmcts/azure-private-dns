@@ -55,6 +55,14 @@ A:
     record:
     - 10.48.95.250
     ttl: 300
+  - name: amp-marketplace
+    record:
+    - 10.48.96.111
+    ttl: 300
+  - name: amp-try-it-now
+    record:
+    - 10.48.96.111
+    ttl: 300
 cname:
   - name: moneyclaims-legal
     record: hmcts-perftest-c5g8ard0d4c5cdd9.z01.azurefd.net.
@@ -259,4 +267,7 @@ cname:
     ttl: 300
   - name: cath-api
     record: cath-api-perftest.service.core-compute-perftest.internal.
+    ttl: 300
+  - name: amp-marketplace-web
+    record: hmcts-perftest-c5g8ard0d4c5cdd9.z01.azurefd.net.
     ttl: 300
