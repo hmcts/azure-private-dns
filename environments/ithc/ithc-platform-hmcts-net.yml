@@ -22,6 +22,9 @@ vnet_links:
     vnet_id: "/subscriptions/2b1afc19-5ca9-4796-a56f-574a58670244/resourceGroups/core-aad-domain-services-mgmt-rg/providers/Microsoft.Network/virtualNetworks/core-aad-domain-services-mgmt-vnet"
   - link_name: "hub-github-network-github-stg"
     vnet_id: "/subscriptions/fb084706-583f-4c9a-bdab-949aac66ba5c/resourceGroups/hub-github-network-rg-stg/providers/Microsoft.Network/virtualNetworks/hub-github-network-github-stg"
+  - link_name: "sps-platform-networking-vnet-ithc"
+    vnet_id: "/subscriptions/3939bf63-a2a9-404f-a023-0d21f1f14548/resourceGroups/rg-sps-platform-ithc/providers/Microsoft.Network/virtualNetworks/sps-platform-networking-vnet-ithc"
+    registration_enabled: false
 A:
   - name: ccd-admin-web
     record:
