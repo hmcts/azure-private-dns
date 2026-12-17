@@ -60,11 +60,11 @@ A:
     ttl: 300
   - name: amp-marketplace
     record:
-    - 10.48.96.111
+    - 10.48.96.114
     ttl: 300
   - name: amp-try-it-now
     record:
-    - 10.48.96.111
+    - 10.48.96.114
     ttl: 300
 cname:
   - name: moneyclaims-legal
