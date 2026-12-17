@@ -1235,6 +1235,10 @@ A:
     ttl: 300
     record:
       - 10.144.31.250
+  - name: aat.api
+    ttl: 300
+    record:
+      - 4.250.58.58
 cname:
   - name: panorama-sandbox
     record: panorama-sbox-uks-0.sandbox.platform.hmcts.net.
