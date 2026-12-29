@@ -309,3 +309,9 @@ cname:
   - name: amp-marketplace-web
     record: hmcts-ithc-h2aabtenhae2aqda.z01.azurefd.net.
     ttl: 300
+  - name: cath
+    record: hmcts-ithc-h2aabtenhae2aqda.z01.azurefd.net.
+    ttl: 300
+  - name: cath-api
+    record: cath-api-ithc.service.core-compute-ithc.internal.
+    ttl: 300
